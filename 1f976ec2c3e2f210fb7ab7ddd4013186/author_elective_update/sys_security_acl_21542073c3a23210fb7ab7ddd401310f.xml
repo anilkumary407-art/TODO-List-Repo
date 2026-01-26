@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1903149_to_do_0_todo_list</name>
+        <operation display_value="delete">delete</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-26 17:54:05</sys_created_on>
+        <sys_id>21542073c3a23210fb7ab7ddd401310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1903149_to_do_0_todo_list</sys_name>
+        <sys_package display_value="To-Do List" source="x_1903149_to_do_0">1f976ec2c3e2f210fb7ab7ddd4013186</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="To-Do List">1f976ec2c3e2f210fb7ab7ddd4013186</sys_scope>
+        <sys_update_name>sys_security_acl_21542073c3a23210fb7ab7ddd401310f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-26 17:54:05</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="To-Do List">1f976ec2c3e2f210fb7ab7ddd4013186</application>
+        <file_path/>
+        <instance_id>beb8142f1b1ab5901024eb9b2d4bcbba</instance_id>
+        <instance_name>dev210409</instance_name>
+        <name>sys_security_acl_21542073c3a23210fb7ab7ddd401310f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>x_1903149_to_do_0_todo_list</name><operation display_value="delete">delete</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-26 17:54:05</sys_created_on><sys_id>21542073c3a23210fb7ab7ddd401310f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1903149_to_do_0_todo_list</sys_name><sys_package display_value="To-Do List" source="x_1903149_to_do_0">1f976ec2c3e2f210fb7ab7ddd4013186</sys_package><sys_policy/><sys_scope display_value="To-Do List">1f976ec2c3e2f210fb7ab7ddd4013186</sys_scope><sys_update_name>sys_security_acl_21542073c3a23210fb7ab7ddd401310f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-26 17:54:05</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>160029978</payload_hash>
+        <record_name>x_1903149_to_do_0_todo_list</record_name>
+        <reverted_from/>
+        <source>1843724ec326f210fb7ab7ddd4013146</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-26 17:54:05</sys_created_on>
+        <sys_id>65542073c3a23210fb7ab7ddd4013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bfb71003f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-26 17:54:05</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>25542073afa232100b129c38f6816a30</update_guid>
+        <update_guid_history>25542073afa232100b129c38f6816a30:160029978</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-26 17:56:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>899579d25aab4b7cad90bb282ac5f424</sys_id>
+        <sys_metadata>21542073c3a23210fb7ab7ddd401310f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1903149_to_do_0_todo_list</sys_name>
+        <sys_package display_value="To-Do List" source="x_1903149_to_do_0">1f976ec2c3e2f210fb7ab7ddd4013186</sys_package>
+        <sys_parent display_value="x_1903149_to_do_0_todo_list">7f446c33c3a23210fb7ab7ddd40131c4</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="To-Do List">1f976ec2c3e2f210fb7ab7ddd4013186</sys_scope>
+        <sys_scope_delete display_value="">ab48d854322a4264af591093bb3678e4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_21542073c3a23210fb7ab7ddd401310f</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_21542073c3a23210fb7ab7ddd401310f">65542073c3a23210fb7ab7ddd4013131</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-26 17:56:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
